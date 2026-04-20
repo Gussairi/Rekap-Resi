@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekap Resi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="./src/output.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-900 font-['Plus_Jakarta_Sans',sans-serif]">
+    <header id="top-nav" class="fixed inset-x-0 top-0 z-50 border-b border-transparent bg-transparent">
+        <nav class="mx-auto flex h-16 w-full max-w-7xl items-center justify-between px-5 sm:px-8" aria-label="Primary">
+            <a href="#hero" class="flex items-center gap-3 shrink-0">
+                <span class="grid h-9 w-9 place-items-center rounded-xl bg-linear-to-br from-sky-500 to-blue-700 text-white shadow-lg shadow-blue-900/30">
+                    <i class="fa-solid fa-box"></i>
+                </span>
+                <span class="text-base font-bold tracking-tight text-white">Rekap Resi</span>
+            </a>
+
+            <ul class="hidden items-center gap-1 md:flex">
+                <li><a href="#features" class="rounded-lg px-4 py-2 text-sm font-medium text-slate-300 hover:bg-white/10 hover:text-white">Fitur</a></li>
+                <li><a href="#how-it-works" class="rounded-lg px-4 py-2 text-sm font-medium text-slate-300 hover:bg-white/10 hover:text-white">Cara Kerja</a></li>
+                <li><a href="#marketplaces" class="rounded-lg px-4 py-2 text-sm font-medium text-slate-300 hover:bg-white/10 hover:text-white">Marketplace</a></li>
+                <li><a href="#testimonials" class="rounded-lg px-4 py-2 text-sm font-medium text-slate-300 hover:bg-white/10 hover:text-white">Testimoni</a></li>
+            </ul>
+
+            <div class="hidden items-center gap-3 md:flex">
+                <a href="/login" class="rounded-xl px-4 py-2 text-sm font-medium text-slate-300 hover:bg-white/10 hover:text-white">Masuk</a>
+                <a href="/register" class="inline-flex items-center gap-2 rounded-xl bg-linear-to-br from-sky-500 to-blue-700 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-blue-900/30">
+                    Mulai Gratis <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+
+            <button id="menu-toggle" class="inline-flex h-9 w-9 items-center justify-center rounded-lg text-slate-300 hover:bg-white/10 md:hidden" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+
+        <div id="mobile-menu" class="hidden border-t border-white/10 bg-slate-950/95 px-5 pb-4 pt-3 md:hidden">
+            <a href="#features" class="block rounded-xl px-4 py-3 text-sm font-medium text-slate-300 hover:bg-white/10 hover:text-white">Fitur</a>
+            <a href="#how-it-works" class="mt-1 block rounded-xl px-4 py-3 text-sm font-medium text-slate-300 hover:bg-white/10 hover:text-white">Cara Kerja</a>
+            <a href="#marketplaces" class="mt-1 block rounded-xl px-4 py-3 text-sm font-medium text-slate-300 hover:bg-white/10 hover:text-white">Marketplace</a>
+            <a href="#testimonials" class="mt-1 block rounded-xl px-4 py-3 text-sm font-medium text-slate-300 hover:bg-white/10 hover:text-white">Testimoni</a>
+            <div class="mt-3 grid gap-2">
+                <a href="/login" class="rounded-xl border border-white/15 px-4 py-3 text-center text-sm font-medium text-slate-300">Masuk</a>
+                <a href="/register" class="rounded-xl bg-linear-to-br from-sky-500 to-blue-700 px-4 py-3 text-center text-sm font-semibold text-white">Mulai Gratis - Gratis Selamanya</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="relative min-h-screen overflow-hidden bg-linear-to-br from-slate-950 via-blue-950 to-slate-900 pt-28">
+            <div class="pointer-events-none absolute inset-0 opacity-25" style="background-image:linear-gradient(rgba(255,255,255,0.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.08) 1px,transparent 1px);background-size:50px 50px"></div>
+            <div class="pointer-events-none absolute -left-10 top-24 h-72 w-72 rounded-full bg-sky-500/20 blur-3xl"></div>
+            <div class="pointer-events-none absolute bottom-10 right-8 h-64 w-64 rounded-full bg-violet-500/20 blur-3xl"></div>
+
+            <div class="relative mx-auto grid w-full max-w-7xl gap-12 px-5 pb-24 sm:px-8 lg:grid-cols-2 lg:items-center">
+                <article>
+                    <p class="inline-flex items-center gap-2 rounded-full border border-sky-300/40 bg-sky-400/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-sky-200">
+                        <i class="fa-solid fa-sparkles"></i>
+                        Platform Logistik Return #1 untuk UMKM
+                    </p>
+                    <h1 class="mt-6 text-4xl font-black leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
+                        Kelola Resi Return
+                        <span class="bg-linear-to-r from-sky-300 via-cyan-300 to-violet-300 bg-clip-text text-transparent"> Lebih Cepat</span>
+                        <br>&amp; Lebih Akurat
+                    </h1>
+                    <p class="mt-5 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg">
+                        Rekap Resi adalah sistem terpusat untuk mencatat, melacak, dan memverifikasi nomor resi pengembalian barang dari semua marketplace dalam satu dashboard.
+                    </p>
+
+                    <ul class="mt-6 space-y-2.5 text-sm text-slate-200" aria-label="Hero perks">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-300"></i>Gratis selamanya untuk paket dasar</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-300"></i>Setup kurang dari 5 menit</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-300"></i>Tidak perlu kartu kredit</li>
+                    </ul>
+
+                    <div class="mt-8 flex flex-wrap gap-3">
+                        <a href="/register" class="inline-flex items-center gap-2 rounded-2xl bg-linear-to-br from-sky-500 to-blue-700 px-7 py-3.5 text-sm font-semibold text-white shadow-xl shadow-blue-900/40">
+                            Mulai Gratis Sekarang
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                        <a href="/login" class="inline-flex items-center gap-2 rounded-2xl border border-white/20 bg-white/10 px-7 py-3.5 text-sm font-semibold text-slate-100">
+                            <i class="fa-solid fa-play text-xs"></i>
+                            Lihat Demo
+                        </a>
+                    </div>
+
+                    <div class="mt-10 flex flex-wrap items-center gap-6">
+                        <div class="text-center"><p class="text-2xl font-extrabold text-white">50K+</p><p class="text-xs text-slate-400">Resi diproses</p></div>
+                        <div class="text-center"><p class="text-2xl font-extrabold text-white">500+</p><p class="text-xs text-slate-400">Pengguna aktif</p></div>
+                        <div class="text-center"><p class="text-2xl font-extrabold text-white">99.9%</p><p class="text-xs text-slate-400">Uptime SLA</p></div>
+                    </div>
+                </article>
+
+                <aside class="hidden lg:block" aria-label="Dashboard preview">
+                    <article class="rounded-3xl border border-white/10 bg-white/10 p-5 shadow-2xl shadow-black/40 backdrop-blur">
+                        <header class="mb-4 flex items-center justify-between border-b border-white/10 pb-4">
+                            <div class="flex items-center gap-3">
+                                <span class="grid h-8 w-8 place-items-center rounded-lg bg-linear-to-br from-sky-500 to-blue-700 text-white"><i class="fa-solid fa-box text-xs"></i></span>
+                                <p class="text-sm font-bold text-white">Dashboard Rekap Resi</p>
+                            </div>
+                            <div class="flex gap-1.5">
+                                <span class="h-2.5 w-2.5 rounded-full bg-red-400"></span>
+                                <span class="h-2.5 w-2.5 rounded-full bg-amber-400"></span>
+                                <span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
+                            </div>
+                        </header>
+
+                        <section class="mb-4 grid grid-cols-3 gap-2.5" aria-label="KPI cards">
+                            <article class="rounded-xl border border-sky-300/20 bg-sky-500/15 p-3 text-center">
+                                <p class="text-lg font-extrabold text-white">51</p>
+                                <p class="text-[11px] text-slate-300">Total Resi</p>
+                            </article>
+                            <article class="rounded-xl border border-emerald-300/20 bg-emerald-500/15 p-3 text-center">
+                                <p class="text-lg font-extrabold text-white">9</p>
+                                <p class="text-[11px] text-slate-300">Hari Ini</p>
+                            </article>
+                            <article class="rounded-xl border border-amber-300/20 bg-amber-500/15 p-3 text-center">
+                                <p class="text-lg font-extrabold text-white">94%</p>
+                                <p class="text-[11px] text-slate-300">Match Rate</p>
+                            </article>
+                        </section>
+
+                        <section class="rounded-xl border border-white/10 bg-white/5 p-3" aria-label="Recent tracking numbers">
+                            <h2 class="mb-2 text-[11px] font-bold tracking-widest text-slate-400">RESI TERBARU</h2>
+                            <ul class="space-y-2.5 text-[12px]">
+                                <li class="flex items-center justify-between border-b border-white/5 pb-2 text-slate-200"><span class="font-mono">JNE000000000001</span><span class="rounded-full bg-emerald-500/15 px-2 py-0.5 text-emerald-300">Diterima</span></li>
+                                <li class="flex items-center justify-between border-b border-white/5 pb-2 text-slate-200"><span class="font-mono">JP000000000003</span><span class="rounded-full bg-amber-500/15 px-2 py-0.5 text-amber-300">Dalam Proses</span></li>
+                                <li class="flex items-center justify-between border-b border-white/5 pb-2 text-slate-200"><span class="font-mono">SPXID0000004</span><span class="rounded-full bg-sky-500/15 px-2 py-0.5 text-sky-300">Menunggu</span></li>
+                                <li class="flex items-center justify-between text-slate-200"><span class="font-mono">ANT000000005</span><span class="rounded-full bg-violet-500/15 px-2 py-0.5 text-violet-300">Selesai</span></li>
+                            </ul>
+                        </section>
+                    </article>
+                </aside>
+            </div>
+        </section>
+
+        <section class="border-b border-slate-200 bg-white py-10" aria-label="Social proof stats">
+            <div class="mx-auto grid w-full max-w-7xl grid-cols-2 gap-4 px-5 sm:grid-cols-4 sm:px-8">
+                <article class="flex items-center gap-4 rounded-2xl border border-sky-200 bg-sky-50 px-5 py-4">
+                    <span class="grid h-10 w-10 place-items-center rounded-xl bg-white text-sky-700"><i class="fa-solid fa-box"></i></span>
+                    <div><p class="text-2xl font-black text-sky-700">50.000+</p><p class="text-xs text-slate-500">Resi diproses</p></div>
+                </article>
+                <article class="flex items-center gap-4 rounded-2xl border border-emerald-200 bg-emerald-50 px-5 py-4">
+                    <span class="grid h-10 w-10 place-items-center rounded-xl bg-white text-emerald-700"><i class="fa-solid fa-users"></i></span>
+                    <div><p class="text-2xl font-black text-emerald-700">500+</p><p class="text-xs text-slate-500">Pengguna aktif</p></div>
+                </article>
+                <article class="flex items-center gap-4 rounded-2xl border border-violet-200 bg-violet-50 px-5 py-4">
+                    <span class="grid h-10 w-10 place-items-center rounded-xl bg-white text-violet-700"><i class="fa-solid fa-arrow-trend-up"></i></span>
+                    <div><p class="text-2xl font-black text-violet-700">94%</p><p class="text-xs text-slate-500">Rata-rata match rate</p></div>
+                </article>
+                <article class="flex items-center gap-4 rounded-2xl border border-amber-200 bg-amber-50 px-5 py-4">
+                    <span class="grid h-10 w-10 place-items-center rounded-xl bg-white text-amber-700"><i class="fa-regular fa-clock"></i></span>
+                    <div><p class="text-2xl font-black text-amber-700">99.9%</p><p class="text-xs text-slate-500">Uptime SLA</p></div>
+                </article>
+            </div>
+        </section>
+
+        <section id="features" class="bg-slate-100 py-20" aria-labelledby="features-title">
+            <div class="mx-auto w-full max-w-7xl px-5 sm:px-8">
+                <header class="mx-auto mb-12 max-w-3xl text-center">
+                    <p class="inline-flex items-center gap-2 rounded-full bg-sky-100 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.15em] text-sky-700"><i class="fa-solid fa-qrcode"></i>Fitur Lengkap</p>
+                    <h2 id="features-title" class="mt-4 text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">Semua yang Anda butuhkan, ada di sini</h2>
+                    <p class="mt-4 text-slate-600">Dari pencatatan manual hingga verifikasi otomatis, Rekap Resi hadir dengan fitur lengkap yang dirancang khusus untuk kebutuhan seller Indonesia.</p>
+                </header>
+
+                <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                    <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"><p class="text-2xl text-sky-600"><i class="fa-solid fa-box-open"></i></p><h3 class="mt-3 font-bold text-slate-900">Tambah Resi Manual</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Input nomor resi satu per satu lewat form yang simpel. Dukung scan barcode langsung dari kamera perangkat Anda.</p></article>
+                    <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"><p class="text-2xl text-emerald-600"><i class="fa-solid fa-file-csv"></i></p><h3 class="mt-3 font-bold text-slate-900">Import CSV Massal</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Upload ratusan resi sekaligus lewat drag dan drop file CSV. Cocok untuk seller volume tinggi saat akhir bulan.</p></article>
+                    <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"><p class="text-2xl text-violet-600"><i class="fa-solid fa-right-left"></i></p><h3 class="mt-3 font-bold text-slate-900">Verifikasi Otomatis</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Bandingkan data internal dengan data marketplace dalam hitungan detik dan langsung ketahui status mismatch.</p></article>
+                    <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"><p class="text-2xl text-amber-600"><i class="fa-solid fa-chart-column"></i></p><h3 class="mt-3 font-bold text-slate-900">Analitik Real-time</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Dashboard grafik interaktif menampilkan tren resi harian, mingguan, dan bulanan secara langsung.</p></article>
+                    <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"><p class="text-2xl text-orange-600"><i class="fa-solid fa-store"></i></p><h3 class="mt-3 font-bold text-slate-900">Multi-Marketplace</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Dukung Shopee, Tokopedia, Lazada, Bukalapak, dan TikTok Shop dari satu dashboard terpusat.</p></article>
+                    <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"><p class="text-2xl text-cyan-600"><i class="fa-solid fa-file-arrow-down"></i></p><h3 class="mt-3 font-bold text-slate-900">Export Laporan</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Ekspor data lengkap ke CSV kapan saja untuk laporan operasional dan rekonsiliasi.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-it-works" class="bg-white py-20" aria-labelledby="how-title">
+            <div class="mx-auto w-full max-w-7xl px-5 sm:px-8">
+                <header class="mx-auto mb-12 max-w-3xl text-center">
+                    <p class="inline-flex items-center gap-2 rounded-full bg-violet-100 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.15em] text-violet-700"><i class="fa-solid fa-right-left"></i>Cara Kerja</p>
+                    <h2 id="how-title" class="mt-4 text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">Mulai dalam 4 langkah mudah</h2>
+                    <p class="mt-4 text-slate-600">Tidak perlu pelatihan khusus. Seller baru bisa langsung paham dalam hitungan menit.</p>
+                </header>
+
+                <ol class="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+                    <li class="rounded-2xl border border-sky-200 bg-sky-50 p-5"><p class="text-xs font-bold uppercase tracking-[0.16em] text-sky-700">Langkah 1</p><h3 class="mt-2 font-bold text-slate-900">Tambah Data Resi</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Input manual, scan barcode, atau upload CSV massal agar data tersimpan otomatis.</p></li>
+                    <li class="rounded-2xl border border-violet-200 bg-violet-50 p-5"><p class="text-xs font-bold uppercase tracking-[0.16em] text-violet-700">Langkah 2</p><h3 class="mt-2 font-bold text-slate-900">Input Data Marketplace</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Masukkan data marketplace sebagai pembanding dengan form atau import CSV.</p></li>
+                    <li class="rounded-2xl border border-amber-200 bg-amber-50 p-5"><p class="text-xs font-bold uppercase tracking-[0.16em] text-amber-700">Langkah 3</p><h3 class="mt-2 font-bold text-slate-900">Bandingkan &amp; Verifikasi</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Klik verifikasi, sistem mencocokkan otomatis dan memberi status data cocok atau tidak.</p></li>
+                    <li class="rounded-2xl border border-emerald-200 bg-emerald-50 p-5"><p class="text-xs font-bold uppercase tracking-[0.16em] text-emerald-700">Langkah 4</p><h3 class="mt-2 font-bold text-slate-900">Analisis &amp; Export</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Lihat ringkasan match-rate, filter status, dan export laporan kapan saja.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="marketplaces" class="border-y border-slate-200 bg-slate-50 py-16" aria-labelledby="market-title">
+            <div class="mx-auto w-full max-w-7xl px-5 sm:px-8">
+                <header class="mb-10 text-center">
+                    <p class="inline-flex items-center gap-2 rounded-full bg-orange-100 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.15em] text-orange-700"><i class="fa-solid fa-store"></i>Integrasi Marketplace</p>
+                    <h2 id="market-title" class="mt-4 text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">Dukung semua marketplace terpopuler Indonesia</h2>
+                    <p class="mt-2 text-slate-500">Kelola resi return dari semua platform dalam satu sistem terpusat.</p>
+                </header>
+
+                <div class="flex flex-wrap justify-center gap-4" aria-label="Marketplace chips">
+                    <article class="flex items-center gap-3 rounded-2xl border border-orange-200 bg-white px-5 py-3.5 text-orange-700 shadow-sm"><span class="text-sm font-semibold">Shopee</span></article>
+                    <article class="flex items-center gap-3 rounded-2xl border border-emerald-200 bg-white px-5 py-3.5 text-emerald-700 shadow-sm"><span class="text-sm font-semibold">Tokopedia</span></article>
+                    <article class="flex items-center gap-3 rounded-2xl border border-sky-200 bg-white px-5 py-3.5 text-sky-700 shadow-sm"><span class="text-sm font-semibold">Lazada</span></article>
+                    <article class="flex items-center gap-3 rounded-2xl border border-rose-200 bg-white px-5 py-3.5 text-rose-700 shadow-sm"><span class="text-sm font-semibold">Bukalapak</span></article>
+                    <article class="flex items-center gap-3 rounded-2xl border border-violet-200 bg-white px-5 py-3.5 text-violet-700 shadow-sm"><span class="text-sm font-semibold">TikTok Shop</span></article>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="bg-white py-20" aria-labelledby="testimonial-title">
+            <div class="mx-auto w-full max-w-7xl px-5 sm:px-8">
+                <header class="mx-auto mb-12 max-w-3xl text-center">
+                    <p class="inline-flex items-center gap-2 rounded-full bg-amber-100 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.15em] text-amber-700"><i class="fa-solid fa-star"></i>Testimoni Pengguna</p>
+                    <h2 id="testimonial-title" class="mt-4 text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">Dipercaya banyak seller</h2>
+                </header>
+
+                <div class="grid gap-6 md:grid-cols-3">
+                    <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"><p class="text-sm leading-relaxed text-slate-600">"Sebelum pakai Rekap Resi, saya harus cek satu per satu di spreadsheet. Sekarang tinggal upload CSV, langsung ketahuan mana yang cocok dan bermasalah. Hemat 2-3 jam kerja per hari."</p><p class="mt-4 text-sm font-bold text-slate-900">Budi Santoso</p><p class="text-xs text-slate-500">Seller Shopee</p></article>
+                    <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"><p class="text-sm leading-relaxed text-slate-600">"Fitur verifikasi otomatisnya luar biasa. Dulu saya sering pusing karena data tidak sinkron. Sekarang sekali klik langsung jelas."</p><p class="mt-4 text-sm font-bold text-slate-900">Siti Rahayu</p><p class="text-xs text-slate-500">Seller Tokopedia &amp; Shopee</p></article>
+                    <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"><p class="text-sm leading-relaxed text-slate-600">"Kami kelola return dari 4 marketplace per hari. Rekap Resi jadi tulang punggung operasional dan memudahkan laporan manajemen."</p><p class="mt-4 text-sm font-bold text-slate-900">Ahmad Fauzi</p><p class="text-xs text-slate-500">Manager Operasional</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section id="cta" class="relative overflow-hidden bg-linear-to-br from-slate-950 via-blue-950 to-slate-900 py-20" aria-labelledby="cta-title">
+            <div class="pointer-events-none absolute -top-20 left-1/4 h-72 w-72 rounded-full bg-sky-500/20 blur-3xl"></div>
+            <div class="pointer-events-none absolute -bottom-20 right-1/4 h-72 w-72 rounded-full bg-violet-500/20 blur-3xl"></div>
+            <div class="relative mx-auto w-full max-w-5xl px-5 text-center sm:px-8">
+                <p class="mx-auto grid h-16 w-16 place-items-center rounded-3xl bg-linear-to-br from-sky-500 to-blue-700 text-2xl text-white shadow-xl shadow-blue-900/40"><i class="fa-solid fa-box"></i></p>
+                <h2 id="cta-title" class="mt-6 text-3xl font-black tracking-tight text-white sm:text-5xl">Mulai kelola resi return Anda hari ini - gratis</h2>
+                <p class="mx-auto mt-5 max-w-2xl text-slate-300">Bergabunglah dengan 500+ seller yang sudah membuktikan efisiensi rekap resi. Daftar dalam 1 menit tanpa kartu kredit.</p>
+
+                <ul class="mt-7 flex flex-wrap justify-center gap-x-6 gap-y-2.5 text-sm text-slate-200" aria-label="CTA perks">
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-300"></i>Gratis selamanya untuk paket dasar</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-300"></i>Import CSV tanpa batas</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-300"></i>Dukungan via email 24/7</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-300"></i>Tidak perlu kartu kredit</li>
+                </ul>
+
+                <div class="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
+                    <a href="/register" class="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-linear-to-br from-sky-500 to-blue-700 px-8 py-4 text-sm font-semibold text-white shadow-xl shadow-blue-900/40 sm:w-auto">Daftar Gratis Sekarang<i class="fa-solid fa-arrow-right text-xs"></i></a>
+                    <a href="/login" class="inline-flex w-full items-center justify-center gap-2 rounded-2xl border border-white/20 bg-white/10 px-8 py-4 text-sm font-semibold text-slate-100 sm:w-auto"><i class="fa-solid fa-right-to-bracket text-xs"></i>Sudah punya akun? Masuk</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-linear-to-b from-slate-900 to-slate-950 text-slate-300">
+        <div class="mx-auto grid w-full max-w-7xl gap-10 px-5 pb-10 pt-14 sm:grid-cols-2 lg:grid-cols-6 sm:px-8">
+            <section class="sm:col-span-2 lg:col-span-2">
+                <div class="flex items-center gap-3">
+                    <span class="grid h-10 w-10 place-items-center rounded-xl bg-linear-to-br from-sky-500 to-blue-700 text-white"><i class="fa-solid fa-box"></i></span>
+                    <span class="text-lg font-bold text-white">Rekap Resi</span>
+                </div>
+                <p class="mt-4 text-sm leading-relaxed text-slate-400">Sistem manajemen resi pengembalian barang yang terpusat, cepat, dan akurat untuk seller Indonesia.</p>
+                <ul class="mt-5 space-y-2 text-sm text-slate-400" aria-label="Contact info">
+                    <li class="flex items-center gap-2.5"><i class="fa-regular fa-envelope text-sky-400"></i>admin@rekapresi.id</li>
+                    <li class="flex items-center gap-2.5"><i class="fa-solid fa-location-dot text-sky-400"></i>Surabaya, Indonesia</li>
+                </ul>
+            </section>
+
+            <nav aria-label="Footer Produk">
+                <p class="text-xs font-bold uppercase tracking-[0.16em] text-slate-500">Produk</p>
+                <ul class="mt-3 space-y-2 text-sm text-slate-400">
+                    <li><a href="#features" class="hover:text-white">Fitur</a></li>
+                    <li><a href="#how-it-works" class="hover:text-white">Cara Kerja</a></li>
+                    <li><a href="#marketplaces" class="hover:text-white">Integrasi Marketplace</a></li>
+                </ul>
+            </nav>
+
+            <nav aria-label="Footer Akun">
+                <p class="text-xs font-bold uppercase tracking-[0.16em] text-slate-500">Akun</p>
+                <ul class="mt-3 space-y-2 text-sm text-slate-400">
+                    <li><a href="/register" class="hover:text-white">Daftar Gratis</a></li>
+                    <li><a href="/login" class="hover:text-white">Masuk</a></li>
+                </ul>
+            </nav>
+
+            <nav aria-label="Footer Perusahaan">
+                <p class="text-xs font-bold uppercase tracking-[0.16em] text-slate-500">Perusahaan</p>
+                <ul class="mt-3 space-y-2 text-sm text-slate-400">
+                    <li><a href="#" class="hover:text-white">Tentang Kami</a></li>
+                    <li><a href="#" class="hover:text-white">Blog</a></li>
+                    <li><a href="#" class="hover:text-white">Karir</a></li>
+                    <li><a href="#" class="hover:text-white">Hubungi Kami</a></li>
+                </ul>
+            </nav>
+
+            <nav aria-label="Footer Legal">
+                <p class="text-xs font-bold uppercase tracking-[0.16em] text-slate-500">Legal</p>
+                <ul class="mt-3 space-y-2 text-sm text-slate-400">
+                    <li><a href="#" class="hover:text-white">Syarat &amp; Ketentuan</a></li>
+                    <li><a href="#" class="hover:text-white">Kebijakan Privasi</a></li>
+                    <li><a href="#" class="hover:text-white">Keamanan Data</a></li>
+                    <li><a href="#" class="hover:text-white">Cookie Policy</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="border-t border-white/10">
+            <div class="mx-auto flex w-full max-w-7xl flex-col items-center justify-between gap-2 px-5 py-4 text-xs text-slate-500 sm:flex-row sm:px-8">
+                <p>&copy; <span id="current-year"></span> Rekap Resi. Hak cipta dilindungi undang-undang.</p>
+                <p>Dibuat untuk seller Indonesia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./src/Script/script.js" defer></script>
+</body>
+</html>
